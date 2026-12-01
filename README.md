@@ -4,6 +4,8 @@ Ye repository **"The Rust Programming Language"** kitab ke Roman Urdu tarjume ka
 
 Ye translation Roman Urdu mein hai, yani Urdu zaban ko Roman/Latin script mein likha gaya hai.
 
+📖 **Parhne ke liye: [fakhir-israr-200219.github.io/rust-roman-urdu](https://fakhir-israr-200219.github.io/rust-roman-urdu/)**
+
 Original kitab [The Rust Programming Language](https://doc.rust-lang.org/book/?utm_source=chatgpt.com) hai.
 
 ## Requirements
